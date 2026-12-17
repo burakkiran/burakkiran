@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Burak
 
-<!--
-**burakkiran/burakkiran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent software developer building fast .NET web products, local-first AI workflows, and practical automation tools.
 
-Here are some ideas to get you started:
+### What I'm Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| [**DUVORY**](https://duvory.com) | Account-free gaming lobby & teammate finder with auto-expiring listings | .NET 10 · MSSQL · Tailwind | Live |
+
+### Tech Stack
+
+- **Backend & Data:** C# · .NET 10 · ASP.NET Core Minimal API · EF Core · MSSQL
+- **Frontend:** HTML5 · Vanilla JS (ES Modules) · Tailwind CSS
+- **AI & Automation:** Python · Docker · n8n · Local LLMs
+
+### Elsewhere
+
+- Website: [duvory.com](https://duvory.com)
